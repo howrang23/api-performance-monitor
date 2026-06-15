@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Performance Monitor</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            padding:20px;
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        .container{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 5px rgba(0,0,0,0.2);
+            width:220px;
+        }
+
+        .value{
+            font-size:24px;
+            font-weight:bold;
+            color:#0078ff;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>🚀 API Performance Monitor</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Status Code</h3>
+            <div class="value">{{status_code}}</div>
+        </div>
+
+        <div class="card">
+            <h3>Current Response Time</h3>
+            <div class="value">{{response_time}} ms</div>
+        </div>
+
+        <div class="card">
+            <h3>Total Requests</h3>
+            <div class="value">{{total_requests}}</div>
+        </div>
+
+        <div class="card">
+            <h3>Average Time</h3>
+            <div class="value">{{avg_time}} ms</div>
+        </div>
+
+        <div class="card">
+            <h3>Fastest Response</h3>
+            <div class="value">{{min_time}} ms</div>
+        </div>
+
+        <div class="card">
+            <h3>Slowest Response</h3>
+            <div class="value">{{max_time}} ms</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
